@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hands-flowers",
+      "description": "Two hands holding over a bed of white flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1610055121281-ac9d8aed3d44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYW5kcyUyMGZsb3dlcnN8ZW58MHx8fHwxNzY5NzUyNzI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hands flowers"
+    }
+  ]
+}
