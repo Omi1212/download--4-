@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Heart Surprise',
-  description: 'A special surprise from Julian to Analucia.',
+  description: 'A special surprise from Omar to Yari.',
 };
 
 export default function RootLayout({
